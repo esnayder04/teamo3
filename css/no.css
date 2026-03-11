@@ -1,0 +1,36 @@
+body{
+    animation: colores 1s infinite;
+}
+
+@keyframes colores{
+    0%{
+        background-color: rgba(84, 80, 83, 0.815);
+    }
+    50%{
+        background-color: rgb(73, 53, 56);
+    }
+    100%{
+        background-color: rgb(55, 39, 44);
+    }
+}
+h1{
+    text-align: center;
+    color: black;
+}
+.culito{
+    display: block;
+    margin: auto;
+}
+.toca{
+  background-color: rgb(245, 58, 241);
+  width: 500px;
+  height: 28px;
+  text-align: center;
+  font-size: 25px;
+  border-radius: 10px;
+  margin: auto;
+}
+.toca a{
+    text-decoration: none;
+    color: black;
+}
